@@ -5,12 +5,12 @@
 * under the terms of the License "Eclipse Public License v1.0"
 * which accompanies this distribution, and is available
 * at the URL "http://www.eclipse.org/legal/epl-v10.html".
-*
+* SPDX-License-Identifier: EPL-2.0
 * Initial Contributors:
 * Nokia Corporation - initial contribution.
 *
 * Contributors:
-*
+* The NeoSymbian Authors (2026): the client starts SISREG.EXE (NeoSymbian/store, docs apps/store.md ST9).
 * Description: 
 * SisRegistry - shared client/server definitions
 *
@@ -33,11 +33,11 @@ namespace Swi
 {
 	
 _LIT(KSisRegistryName,"!SisRegistryServer");    // name to connect to
-_LIT(KSisRegistryImg, "SisRegistryServer");		// DLL/EXE name
+_LIT(KSisRegistryImg, "sisreg");		// DLL/EXE name -- NeoSymbian: SISREG.EXE, the registry from NEOINST's records
 _LIT(KSisRegistryShortName, "SisRegistry");	    // name used for identication when panicking 
                                                 // clients  - has to be less than 16 bytes
 
-const TUid KServerUid3				={0x10202DCA};
+const TUid KServerUid3				={0xE0009003};	// NeoSymbian: SISREG.EXE's UID3 (was 0x10202DCA)
 
 const TInt KMaxSisRegistryMessage	=100;
 const TInt KDefaultBufferSize		=2048;
